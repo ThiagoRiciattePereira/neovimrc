@@ -9,4 +9,4 @@ Hii, it's my config of neovim, so enjoy!!
 ```
 git clone https://github.com/ThiagoRiciattePereira/neovimrc.git
 ```
-![image](https://github.com/user-attachments/assets/827cb1c7-bb3f-4a32-874b-889c80f3b925)
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/f1b2cc79-82fd-4703-9956-40d8123a520f" />
